@@ -12,7 +12,7 @@ javascript:d=document;s=d.createElement('script');s.src='https://bit.ly/2mUZwkh'
 
 # 使い方 
 1. SARで動作確認ずみのScriptを、ネット(含むlocalhost)にupします。
-1. PCで、Bookmark作成用の **https://take4123.github.io/mSAR/** を開き
+1. PCで、Bookmark作成用の **https://QRde.github.io/SAR/** を開き
 各Scriptのurlを、SARでの順番どおりに記入し、create Bookmarklet ボタンをクリックします。
 Scriptを非公開にする場合は、AES暗号化ツールを使ってください。
 1. 作成されたBookmarkletを、ブラウザに登録します。
