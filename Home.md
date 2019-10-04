@@ -22,13 +22,13 @@ Scriptを非公開にする場合は、AES暗号化ツールを使ってくだ�
 Chromeをお使いなら、連携機能により、メニューにBookmarkletがMobileに出来ているので、それを実行するだけです。
 
 1. 実行すると、そのページの一番上に青い入力行が現れます。
-1.1 javascriptを書いてblurすると実行されます
-1.1 .jsファイルをDnDすると
-1.1.1 "javascript:"で始まる.jsファイルは実行されます。
-1.1.1 "(()=>{"で始まり"})()"で終わる.jsファイルは即実行されます。
-1.1.1 それ以外のファイルは、filename.jsの名前でlocalStorageに保存されます。
+* javascriptを書いてblurすると実行されます
+* .jsファイルをDnDすると
+* "javascript:"で始まる.jsファイルは実行されます。
+* "(()=>{"で始まり"})()"で終わる.jsファイルは即実行されます。
+* それ以外のファイルは、filename.jsの名前でlocalStorageに保存されます。
          [使い方は](https://QRde.github.io/SAR/)
-1.2.1 **One more thing**
+* **One more thing**
 青い入力欄の左側に、**QR**と表示されたボタンがあります。
 ここをトグルすると、QRコードリーダーが現れます(w/o iOS)。
 QRコードに書かれたjavascriptを実行することが出来ます。
