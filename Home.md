@@ -1,4 +1,4 @@
-javascript:d=document;s=d.createElement('script');s.src='https://bit.ly/2mUZwkh';s.id='genie.js';d.head.appendChild(s);
+javascript:d=document;s=d.createElement('script');s.src='https://QRde.github.io/SAR/genie.js';s.id='genie.js';d.head.appendChild(s);
 
 # mSARとは
 **mSAR**は、Chrmoe 拡張機能の [**ScriptAutoRunner(SAR)**](https://chrome.google.com/webstore/detail/scriptautorunner/gpgjofmpmjjopcogjgdldidobhmjmdbm?hl=ja) の**モバイル版**です。
