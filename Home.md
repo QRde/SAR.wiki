@@ -2,12 +2,12 @@ javascript:d=document;s=d.createElement('script');s.src='https://QRde.github.io/
 
 # Genieとは
 **Chrmoe 拡張機能の [**ScriptAutoRunner(SAR)**](https://chrome.google.com/webstore/detail/scriptautorunner/gpgjofmpmjjopcogjgdldidobhmjmdbm?hl=ja) の**モバイル版**です。
- Aladdinの魔法のランプの魔人のように、javascriptで呼べば願い事を叶えてくれると思います。 
 
 **SARは** 、任意のサイトで思うがままに機能拡張が可能なToolで作者には大変感謝しています。
 
 **SAR**でやりたいことが自由にできるようになると、**同じことをモバイルでもやりたい**
 、**iPhone Andoroid PCなど機種依存性なくやりたい**、そんな気持ちが強くなり、**Genie**を作りました。 
+ Aladdinの魔法のランプの魔人のように、javascriptで呼べば願い事を叶えてくれると思います。 
 
 **Genieは、PCとAndroidのChrome、iOSのChromeとSafari**で動作確認済みです。
 
@@ -30,7 +30,7 @@ Chromeをお使いなら、連携機能により、メニューにBookmarkletが
          [使い方は](https://QRde.github.io/SAR/)
 1.2.1 **One more thing**
 青い入力欄の左側に、**QR**と表示されたボタンがあります。
-ここをトグルすると、QRコードリーダーが現れます。
+ここをトグルすると、QRコードリーダーが現れます(w/o iOS)。
 QRコードに書かれたjavascriptを実行することが出来ます。
 
 # 注意点
